@@ -8,7 +8,7 @@ This project demonstrates clean UI, smooth navigation, and modular component str
 ## 📸 Home Screen Preview
 Add your screenshot here:
 
-![Home Screen](.\src\assets\homeS.png)
+![Home Screen](./src/assets/homeS.png)
 
 ---
 
